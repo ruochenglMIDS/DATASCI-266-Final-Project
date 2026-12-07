@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+datasets
+nltk
+sentence-transformers
+torch
+tqdm
+pyarrow
+jupyterlab
+ipykernel
+ipywidgets

@@ -1,0 +1,101 @@
+source_id,original,augmented,label,operation,order,similarity,method,audit_id,human_label,correct,unclear,incorrect
+291,", home movie will leave you wanting more , not to mention leaving you with some laughs and a smile on your face .",", home movie look will leave you wanting more , not to mention leaving you quotation with some laughs and a smile on your face .",1,RI,1,0.88302696,Matched EDA,5,1,True,False,False
+1737,"satisfyingly scarifying , fresh and old-fashioned at the same time .","satisfyingly scarifying , fresh and passe old-fashioned at the same time .",1,RI,1,0.95582044,Matched EDA,78,1,True,False,False
+1959,its cheesy screenplay,its cheesy sleazy screenplay,0,RI,3,0.90182924,Matched EDA,81,0,True,False,False
+2343,"he 's just a sad aristocrat in tattered finery ,","he 's just sad aristocrat in tattered finery ,",0,RD,1,0.99298245,Matched EDA,48,0,True,False,False
+3960,", it drags","scuff , it drags",0,RI,2,0.6707264,Matched EDA,16,0,True,False,False
+4462,tells a story whose restatement is validated by the changing composition of the nation .,tells a story whose restatement is validated by the changing composition of interchange the nation .,1,RI,0,0.92912716,Matched EDA,33,-1,False,True,False
+7551,", there is almost nothing in this flat effort that will amuse or entertain them , either .",", there is almost nothing in this flat effort that flavorless will amuse or entertain them , either .",0,RI,3,0.66233766,Matched EDA,53,0,True,False,False
+8105,paid in full is remarkably engaging despite being noticeably derivative of goodfellas and at least a half dozen other trouble-in-the-ghetto flicks .,paid in full engaging remarkably is despite being noticeably derivative of goodfellas a at least and half dozen other trouble-in-the-ghetto flicks .,1,RS,0,0.955529,Matched EDA,39,-1,False,True,False
+8452,so crucial to the genre and another first-rate performance,so crucial to genre and another first-rate performance,1,RD,3,0.9838503,Matched EDA,51,1,True,False,False
+8699,first-time director joão pedro rodrigues ' unwillingness to define his hero 's background or motivations becomes more and more frustrating as the film goes on .,first-time director joão pedro rodrigues ' unwillingness to define his hero 's background or on becomes motivations and more frustrating as the film goes more .,0,RS,0,0.9927993,Matched EDA,31,0,True,False,False
+9278,'s impossible to claim that it is `` based on a true story '' with a straight face,'s a to claim that it is `` based on impossible true story '' with a straight face,0,RS,1,0.94821286,Matched EDA,9,-1,False,True,False
+9279,drag an audience,drag audience,0,RD,1,0.9558579,Matched EDA,26,1,False,False,True
+9576,be called animation,be animation,1,RD,0,0.8471588,Matched EDA,15,-1,False,True,False
+10387,enact a sort of inter-species parody of a vh1 behind the music episode,of a sort of inter-species parody enact a vh1 behind the music episode,0,RS,0,0.9871419,Matched EDA,46,-1,False,True,False
+10564,a really good premise,really a good premise,1,RS,0,0.9610442,Matched EDA,89,1,True,False,False
+11440,is so film-culture referential that the final product is a ghost,is so film-culture referential that spectre the final product is a ghost,0,RI,1,0.82993007,Matched EDA,64,0,True,False,False
+12624,love moore or,love g. e. moore moore or,1,RI,1,0.9180293,Matched EDA,36,1,True,False,False
+16411,"the sentimental script has problems , but the actors pick up the slack .","sentimental script has problems , but the actors pick up the slack .",1,RD,1,0.98996747,Matched EDA,49,1,True,False,False
+18777,", then knock yourself out and enjoy the big screen postcard that is a self-glorified martin lawrence lovefest .",", then knock yourself out and enjoy the screen postcard that is a self-glorified martin lawrence lovefest .",0,RD,2,0.9773127,Matched EDA,17,1,False,False,True
+19064,"`` based on true events , '' a convolution of language that suggests it 's impossible to claim that it is `` based on a true story '' with a straight face .","`` based on true events , '' a convolution of language that suggests it 's impossible to claim that consecutive it is `` based on a true story '' with a straight indicate face base .",0,RI,0,0.9646095,Matched EDA,42,-1,False,True,False
+25501,american adobo has its heart ( and its palate ) in the right place,american adobo its heart ( and its palate ) in the right place,1,RD,2,0.9689371,Matched EDA,86,1,True,False,False
+25926,ragbag,mingle-mangle ragbag,0,RI,0,0.6907914,Matched EDA,80,0,True,False,False
+30083,technically proficient and,technically proficient skillful and,1,RI,0,0.9064055,Matched EDA,2,1,True,False,False
+33230,hopkins ) does n't so much phone in his performance as fax it .,hopkins ) does n't so much phone in his performance as fax it execution .,0,RI,3,0.9720156,Matched EDA,82,-1,False,True,False
+35155,irredeemably awful,irredeemably awful awing,0,RI,0,0.77349085,Matched EDA,47,0,True,False,False
+35431,effortlessly draws you in,effortlessly get draws you in,1,RI,3,0.9110787,Matched EDA,44,1,True,False,False
+39039,with a momentum that never lets up,with a momentum that never lets up allow,1,RI,0,0.9497164,Matched EDA,6,1,True,False,False
+40568,sparkling with ideas,sparkling scintillate with ideas,1,RI,0,0.76648325,Matched EDA,41,1,True,False,False
+44094,buoyant energy level,perky energy level,1,SR,2,0.46179757,Matched EDA,18,1,True,False,False
+44550,cinematic poet,poet cinematic,1,RS,0,0.9455967,Matched EDA,77,1,True,False,False
+50506,murk,murkiness,0,SR,0,0.6181104,Matched EDA,24,0,True,False,False
+51110,try hard but come off too amateurish and awkward,try hard but come too amateurish and awkward,0,RD,0,0.9407314,Matched EDA,29,0,True,False,False
+51661,with a sense of wonder,with a sense of marvel,1,SR,0,0.65117294,Matched EDA,71,-1,False,True,False
+52584,ca n't even do that much .,ca n't practically even do that much .,0,RI,2,0.9585747,Matched EDA,25,-1,False,True,False
+56258,most of the storylines feel like time fillers between surf shots .,feel of the storylines most like time fillers between surf shots .,0,RS,0,0.9821547,Matched EDA,38,0,True,False,False
+59055,of a particularly nightmarish fairytale,of a particularly nightmarish fairy story,0,SR,0,0.9436788,Matched EDA,12,0,True,False,False
+59480,"is a distinct rarity , and an event","tenuity is a distinct rarity , and an event",1,RI,3,0.6187406,Matched EDA,55,-1,False,True,False
+59962,"loud , low-budget and tired",loud low-budget and tired,0,RD,2,0.9737662,Matched EDA,76,0,True,False,False
+60187,bartleby squanders as much as it gives out .,bartleby squanders as much . it gives out as,0,RS,3,0.98801535,Matched EDA,50,-1,False,True,False
+61601,whether or not,whether not,0,RD,2,0.82818425,Matched EDA,7,-1,False,True,False
+62206,that what we have here is a load of clams left in the broiling sun for a good three days,that what we have here is a laden of clams allow for in the broiling sun for a good three days,0,SR,1,0.9425404,Matched EDA,1,-1,False,True,False
+62944,loathe,loathe abominate,0,RI,0,0.62405336,Matched EDA,66,0,True,False,False
+63254,is to see two academy award winning actresses ( and one academy award winning actor ) succumb to appearing in this junk that 's tv sitcom material at best,is to see two academy award winning actresses ( and one academy award fetching doer ) succumb to appearing in this junk that 's tv sitcom material at best,0,SR,1,0.9321598,Matched EDA,34,0,True,False,False
+64163,"with a romantic comedy plotline straight from the ages , this cinderella story does n't have a single surprise up its sleeve .","with a romantic comedy plotline straight from the ages , this cinderella story does n't a single surprise up its sleeve .",0,RD,1,0.9949103,Matched EDA,59,0,True,False,False
+65907,b-movie imagination,b-movie,0,RD,2,0.80219674,Matched EDA,10,0,True,False,False
+66478,flaccid satire,soft satire,0,SR,1,0.541214,Matched EDA,37,1,False,False,True
+66500,its boundary-hopping formal innovations and glimpse,boundary-hopping formal innovations glimpse,1,RD,3,0.96625865,Matched EDA,61,1,True,False,False
+66833,of the charm and little,of the charm and small,1,SR,1,0.91126704,Matched EDA,35,1,True,False,False
+66880,would be forgettable if it were n't such a clever adaptation of the bard 's tragic play,bard be forgettable if it were n't such a clever adaptation of the would 's tragic play,1,RS,3,0.9660313,Matched EDA,68,0,False,False,True
+67208,lax and limp,lax hitch and limp,0,RI,3,0.7347895,Matched EDA,19,-1,False,True,False
+291,", home movie will leave you wanting more , not to mention leaving you with some laughs and a smile on your face .",", your movie will leave you wanting more , not to mention some you with leaving laughs and a smile on home face .",1,RS,3,0.8826136,Improved EDA,60,1,True,False,False
+1737,"satisfyingly scarifying , fresh and old-fashioned at the same time .","satisfyingly scarifying , fresh and passe old-fashioned at the same time .",1,RI,1,0.95582044,Improved EDA,78,1,True,False,False
+1959,its cheesy screenplay,cheesy its screenplay,0,RS,2,0.95797193,Improved EDA,90,0,True,False,False
+2343,"he 's just a sad aristocrat in tattered finery ,","he 's a sad aristocrat in tattered finery ,",0,RD,3,0.9851639,Improved EDA,79,-1,False,True,False
+3960,", it drags","drags it ,",0,RS,3,0.8901114,Improved EDA,45,1,False,False,True
+4462,tells a story whose restatement is validated by the changing composition of the nation .,tells a story state whose restatement is validated by the changing composition of the nation .,1,RI,3,0.9704752,Improved EDA,58,-1,False,True,False
+7551,", there is almost nothing in this flat effort that will amuse or entertain them , either .",", there is almost nothing in this flat travail that will amuse or entertain them , either .",0,SR,5,0.83353114,Improved EDA,3,0,True,False,False
+8105,paid in full is remarkably engaging despite being noticeably derivative of goodfellas and at least a half dozen other trouble-in-the-ghetto flicks .,paid in full engaging remarkably is despite being noticeably derivative of goodfellas a at least and half dozen other trouble-in-the-ghetto flicks .,1,RS,0,0.955529,Improved EDA,39,-1,False,True,False
+8452,so crucial to the genre and another first-rate performance,so crucial to the genre and some other first-rate performance,1,SR,2,0.9937651,Improved EDA,13,1,True,False,False
+8699,first-time director joão pedro rodrigues ' unwillingness to define his hero 's background or motivations becomes more and more frustrating as the film goes on .,first-time director joão pedro rodrigues ' unwillingness to define his hero 's background signal or motivations becomes more and more frustrating as the film cash in one's chips on .,0,SR,3,0.8652121,Improved EDA,70,0,True,False,False
+9278,'s impossible to claim that it is `` based on a true story '' with a straight face,'s a to claim that it is `` based on impossible true story '' with a straight face,0,RS,1,0.94821286,Improved EDA,9,-1,False,True,False
+9279,drag an audience,drag audience,0,RD,1,0.9558579,Improved EDA,26,1,False,False,True
+9576,be called animation,be animation called,1,RS,2,0.9738515,Improved EDA,67,0,False,False,True
+10387,enact a sort of inter-species parody of a vh1 behind the music episode,enact a sort of inter-species parody of a vh1 slow behind the music episode,0,RI,3,0.9484978,Improved EDA,73,-1,False,True,False
+10564,a really good premise,a really proficient premise,1,SR,1,0.7741696,Improved EDA,87,1,True,False,False
+11440,is so film-culture referential that the final product is a ghost,specter is so film-culture referential that the final product is a ghost,0,RI,0,0.7708784,Improved EDA,62,0,True,False,False
+12624,love moore or,love g. e. moore or,1,SR,0,0.8893899,Improved EDA,20,1,True,False,False
+16411,"the sentimental script has problems , but the actors pick up the slack .","the sentimental script has schmaltzy problems , but the actors pick up the slack .",1,RI,3,0.9336195,Improved EDA,74,-1,False,True,False
+18777,", then knock yourself out and enjoy the big screen postcard that is a self-glorified martin lawrence lovefest .",", then knock yourself out and revel the big screen postcard that is a self-glorified martin lawrence lovefest .",0,SR,3,0.9762219,Improved EDA,54,-1,False,True,False
+19064,"`` based on true events , '' a convolution of language that suggests it 's impossible to claim that it is `` based on a true story '' with a straight face .","`` based on it events , '' a convolution of language that suggests it 's that to claim impossible true is `` based on a . story '' with a straight face true",0,RS,1,0.9417772,Improved EDA,8,-1,False,True,False
+25501,american adobo has its heart ( and its palate ) in the right place,adobo has its heart ( and its palate ) in the right place,1,RD,0,0.8917862,Improved EDA,27,1,True,False,False
+25926,ragbag,ragbag mishmash,0,RI,5,0.83573186,Improved EDA,28,0,True,False,False
+30083,technically proficient and,technically good proficient and,1,RI,5,0.93421173,Improved EDA,32,1,True,False,False
+33230,hopkins ) does n't so much phone in his performance as fax it .,hopkins ) does n't so lots phone in his performance as fax it .,0,SR,1,0.99321145,Improved EDA,22,-1,False,True,False
+35155,irredeemably awful,unspeakable irredeemably awful,0,RI,4,0.86563265,Improved EDA,4,0,True,False,False
+35431,effortlessly draws you in,effortlessly in you draws,1,RS,0,0.9366292,Improved EDA,88,1,True,False,False
+39039,with a momentum that never lets up,with a momentum that never up lets,1,RS,4,0.90310365,Improved EDA,65,1,True,False,False
+40568,sparkling with ideas,sparkling scintillate with ideas,1,RI,0,0.76648325,Improved EDA,41,1,True,False,False
+44094,buoyant energy level,buoyant level energy,1,RS,4,0.97446907,Improved EDA,21,1,True,False,False
+44550,cinematic poet,poet cinematic,1,RS,0,0.9455967,Improved EDA,77,1,True,False,False
+50506,murk,murkiness murk,0,RI,4,0.8605684,Improved EDA,84,0,True,False,False
+51110,try hard but come off too amateurish and awkward,try hard come up but come off too amateurish and awkward,0,RI,2,0.8444165,Improved EDA,30,0,True,False,False
+51661,with a sense of wonder,with a sense of curiosity,1,SR,4,0.76240015,Improved EDA,23,1,True,False,False
+52584,ca n't even do that much .,ca n't practically even do that much .,0,RI,2,0.9585747,Improved EDA,25,-1,False,True,False
+56258,most of the storylines feel like time fillers between surf shots .,most of the storylines feel like time fillers between shots surf .,0,RS,3,0.9809831,Improved EDA,75,0,True,False,False
+59055,of a particularly nightmarish fairytale,of a particularly nightmarish fairytale hair-raising,0,RI,3,0.7607608,Improved EDA,40,0,True,False,False
+59480,"is a distinct rarity , and an event","is a distinct rarity , upshot and an event",1,RI,0,0.79810596,Improved EDA,69,-1,False,True,False
+59962,"loud , low-budget and tired",loud low-budget and tired,0,RD,2,0.9737662,Improved EDA,76,0,True,False,False
+60187,bartleby squanders as much as it gives out .,bartleby squanders much as it gives out .,0,RD,1,0.9913948,Improved EDA,56,0,True,False,False
+61601,whether or not,or whether not,0,RS,0,0.8912507,Improved EDA,11,-1,False,True,False
+62206,that what we have here is a load of clams left in the broiling sun for a good three days,that what we have here is a laden of clams allow for in the broiling sun for a good three days,0,SR,1,0.9425404,Improved EDA,1,-1,False,True,False
+62944,loathe,abhor loathe,0,RI,4,0.7893208,Improved EDA,85,0,True,False,False
+63254,is to see two academy award winning actresses ( and one academy award winning actor ) succumb to appearing in this junk that 's tv sitcom material at best,is to see two academy award winning actresses ( and one academy honor winning actor ) succumb to appearing in this detritus that 's tv sitcom material at best,0,SR,2,0.93954325,Improved EDA,83,0,True,False,False
+64163,"with a romantic comedy plotline straight from the ages , this cinderella story does n't have a single surprise up its sleeve .","with a romantic comedy plotline straight from senesce the ages , this cinderella story does n't have ace a single surprise up its sleeve .",0,RI,3,0.94678986,Improved EDA,43,-1,False,True,False
+65907,b-movie imagination,b-movie imagery,0,SR,0,0.79968524,Improved EDA,72,0,True,False,False
+66478,flaccid satire,satire flaccid,0,RS,3,0.98576725,Improved EDA,14,0,True,False,False
+66500,its boundary-hopping formal innovations and glimpse,boundary-hopping formal innovations glimpse,1,RD,3,0.96625865,Improved EDA,61,1,True,False,False
+66833,of the charm and little,of the niggling charm and little,1,RI,3,0.76898086,Improved EDA,52,1,True,False,False
+66880,would be forgettable if it were n't such a clever adaptation of the bard 's tragic play,would be forgettable if it were such a bard 's tragic play,1,RD,2,0.9134675,Improved EDA,63,0,False,False,True
+67208,lax and limp,lax loose and limp,0,RI,6,0.86547756,Improved EDA,57,0,True,False,False
